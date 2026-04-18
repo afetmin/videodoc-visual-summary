@@ -1,0 +1,11 @@
+[project]
+name = "videodoc-visual-summary"
+version = "0.1.0"
+description = "Convert videos into Markdown visual-summary documents."
+requires-python = ">=3.9"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
